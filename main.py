@@ -6,7 +6,7 @@ def fill_table_from_csv(table_name, file_name):
     conn = psycopg2.connect(
         dbname= 'north',
         user= 'postgres',
-        password= 'vlAd2oo2$',
+        password= '*******',
         port= '5432',
         host= 'localhost'
     )
